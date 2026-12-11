@@ -1,0 +1,10 @@
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Junk from OS and editors
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
